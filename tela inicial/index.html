@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>SRC-Inicio</title>
+</head>
+<style>
+    h1{
+      color: #fff;
+        font-size: 60px;
+        text-align:center;
+        background-size: 100% 400%;
+        text-align:center; 
+
+    }
+    /* Botão dos 3 pontinhos */
+    .menu-btn {
+      color: #fff;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 24px;
+    }
+
+    /* Menu dropdown */
+    .menu {
+      display: none;
+      position: absolute;
+      background: #fff;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-shadow: 0 4px 8px rgba(255, 255, 255, 0.11);
+      margin-top: 5px;
+      min-width: 180px;
+    }
+
+    .menu a {
+      display: block;
+      padding: 10px;
+      text-decoration: none;
+      color: #000000;
+    }
+
+    .menu a:hover {
+      background: #f0f0f0;
+    } body{
+      background-repeat: no-repeat;
+      background-size: cover;
+      height: 100vh;
+    } img{
+      position: absolute;
+      height: 40vh; 
+      top: 50%;       /* Centraliza verticalmente */
+      left: 50%;      /* Centraliza horizontalmente */
+      transform: translate(-50%, -50%); /* Ajusta o ponto de referência */
+    }
+  </style>
+</head>
+<body>
+  <h1> BEM-VINDO!</h1>
+  <!-- Botão de 3 pontinhos -->
+  <button class="menu-btn">⋮</button>
+  
+  <!-- Menu -->
+  <div class="menu" id="menu">
+    <a href="/tela inicial/paginas/configurações.html">Configurações</a>
+    <a href="/tela inicial/paginas/estoque.html">Gestão de Estoque</a>
+    <a href="/tela inicial/paginas/nf.html">Notas Fiscais</a>
+    <a href="/tela inicial/paginas/setor_cadastro.html">Cadastro</a>
+    <a href="/tela inicial/paginas/vendas.html">Painel de Vendas</a>
+  </div>
+
+  <script>
+    const btn = document.querySelector(".menu-btn");
+    const menu = document.getElementById("menu");
+
+    // Abre/fecha menu ao clicar
+    btn.addEventListener("click", () => {
+      menu.style.display = menu.style.display === "block" ? "none" : "block";
+    });
+
+    // Fecha o menu ao clicar fora
+    window.addEventListener("click", (e) => {
+      if (!btn.contains(e.target) && !menu.contains(e.target)) {
+        menu.style.display = "none";
+      }
+    });
+    </script>
+  <header>
+    <img src="/img/logo.png" alt="Logo src">
+  </header>
+</body>
+</html>

@@ -1,0 +1,14 @@
+body{  
+    background-image: linear-gradient(to right,#20335C, #343434);
+    font-family: Times New Roman, Times, 'serif';
+    font-size: medium
+    
+} h1{
+    text-align: center;
+} a{
+        border-radius: 20px;
+        padding: 20px;
+        display: inline-block;
+        margin-bottom: 10px;
+        text-decoration: none;
+}
